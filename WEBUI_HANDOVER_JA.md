@@ -83,8 +83,8 @@ git push origin main
 
 ```sh
 cd ~/myAGV
-git pull --ff-only FORK_URL main && pm2 restart myagv-web myagv-api
-pm2 status
+git pull
+pm2 restart myagv-web myagv-api
 ```
 
 依存関係も変更した場合は、再起動前に[日本語READMEの更新手順](README.ja.md#ロボットの-webui-を起動更新する)に従ってください。

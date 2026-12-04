@@ -71,13 +71,10 @@ winget install -e --id astral-sh.uv
 
 ![PCでコードを編集・コミットし、自分のフォークへpush。myAGVでpullしてサービスを再起動する流れ](doc/diagrams/local-development.png)
 
-**手元のPC**　初回は `git clone FORK_URL` で取得します。クローンしたフォルダーの `main` で編集・テストし、`FILE` を変更したファイル名に置き換えて実行します。
-
-```powershell
-git add -- FILE
-git commit -m "変更内容"
-git push origin main
-```
+**手元のPC**
+変更したらcontrole+cで保存
+そしたらgithubでcommit mainを押し、fetch originを押す
+そしたら変更完了できる
 
 **myAGV**　機体を停止し、PCから `ssh er@172.28.13.26` で接続します。WebUIとAPIを更新する例です。
 
